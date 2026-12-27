@@ -1,2 +1,19 @@
 
 /* Your CSS Code here. */
+ul{
+	display: flex; 
+	gap: 16px; 
+	list-style: none;
+}
+
+nav a{
+	color: black;
+	font-family: sans-serif;
+	font-weight: bold;
+	text-decoration: none;
+}
+
+img{
+	/* object-fit ; */
+	row-gap: 48px;
+}
